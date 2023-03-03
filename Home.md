@@ -1,0 +1,72 @@
+# .Net, Docker And PostgreSQL
+In today's rapidly-evolving technological landscape, the .NET Framework has emerged as one of the most popular and widely-used platforms for developing and deploying powerful software applications. When combined with Docker containerization and the PostgreSQL relational database management system, .NET developers gain even greater flexibility and scalability in their development workflows. 
+This powerful trio of technologies offers developers the ability to build, test, and deploy applications with ease, while also streamlining the deployment process and reducing the risk of configuration errors. Whether you're working on a small-scale project or building complex, enterprise-level applications, the combination of .NET, Docker, and PostgreSQL can help you achieve your goals quickly and efficiently.
+
+
+## We Will Lean:
+* Containerization
+* Images
+* Docker
+* Simple example.
+* .Net app and PostgreSql decoraiztion Containerization
+
+
+## Containerization:
+It is a technology that enables developers to package their applications into self-contained, isolated units that can be deployed and run on any platform. 
+It provide a consistent environment for applications, regardless of the underlying infrastructure.
+
+
+## Images:
+* Everything needed to run an application, including code, libraries, dependencies, and configurations.
+* You can create image from a base image and can be customized to meet the requirements of the application. 
+* Image is a snapshot of an environment, and a container runs the software. 
+* You can create many containers from the same image, each with its own unique data and state. 
+
+
+## Docker:
+Open-source platform and the most popular containerization platform, has revolutionized the way applications are built, deployed, and managed. 
+Allows developers to package their applications into containers and deploy them to any environment with ease
+What is the other containerization platforms?
+
+
+## DockerFile:
+Text file that contains a set of instructions to build a Docker image. 
+The Dockerfile defines the base image, the environment variables, the required packages, the application code, and other necessary components needed to create the image.
+
+Here is an example of a simple Dockerfile:
+```bash
+# Set the base image to use
+FROM ubuntu:latest
+
+# Update the package lists and install necessary packages
+RUN apt-get update && \
+    apt-get install -y nginx
+
+# Copy the nginx configuration file
+COPY nginx.conf /etc/nginx/nginx.conf
+
+# Expose port 80 for the container
+EXPOSE 80
+
+# Start nginx when the container starts
+CMD ["nginx", "-g", "daemon off;"]
+```
+
+
+## Problems and Why we need Docker?
+Docker solves several problems faced by developers and organizations in modern software development. Some of the problems that Docker solves are
+### Environment inconsistencies:
+ In traditional development environments, developers often face issues with environment inconsistencies. A developer's machine may have different software versions, configurations, and dependencies than the production environment. Docker solves this problem by providing a consistent environment for applications to run in, regardless of the underlying infrastructure.
+### Dependency management:
+ In traditional development, managing dependencies can be a challenging task, as it can be time-consuming and prone to errors. Docker simplifies dependency management by allowing developers to package all dependencies into a container image. This image can be shared and run on any platform that supports Docker, eliminating the need for manual dependency installations.
+### Infrastructure limitations: 
+Traditional development environments are often limited by the underlying infrastructure, such as hardware or operating systems. Docker overcomes this limitation by providing a containerized environment that can run on any platform that supports Docker. This makes it easier to develop and deploy applications on a wide range of systems, including local machines, cloud environments, and hybrid setups.
+### Version control:
+ Docker enables version control of container images, making it easier to track changes, manage updates, and roll back to previous versions. This ensures consistency and reliability in the deployment of applications.
+### Collaboration:
+ Docker simplifies collaboration between developers, testers, and operations teams. Developers can share their Docker images with other teams, making it easier to test and deploy applications across different environments.
+
+
+
+
+
