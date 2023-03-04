@@ -50,7 +50,8 @@ EXPOSE 80
 # Start nginx when the container starts
 CMD ["nginx", "-g", "daemon off;"]
 ```
-
+Docker Compose:
+Tool for defining and running multi-container Docker applications. It allows developers to define a group of related services, such as web server, database server, and cache server, in a single file called a Compose file, which specifies how the containers should be configured and connected to each other.
 
 ## Problems and Why we need Docker?
 Docker solves several problems faced by developers and organizations in modern software development. Some of the problems that Docker solves are
