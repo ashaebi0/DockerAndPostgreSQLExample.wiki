@@ -53,7 +53,7 @@ Docker Compose:
 * Tool for defining and running multi-container Docker applications. It allows developers to define a group of related services, such as web server, database server, and cache server, in a single file called a Compose file, which specifies how the containers should be configured and connected to each other.
 
 Here is an example of a general Docker Compose file
-```bash
+```yaml
 version: '3'
 services:
   web:
