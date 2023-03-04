@@ -9,10 +9,10 @@ This powerful trio of technologies offers developers the ability to build, test,
 * Simple example.
 * .Net app example
 
-
 ## Containerization:
-It is a technology that enables developers to package their applications into self-contained, isolated units that can be deployed and run on any platform. 
-It provide a consistent environment for applications, regardless of the underlying infrastructure.
+* Is the process of packaging an application and its dependencies into a container image, which is a lightweight and portable executable package that can run consistently across different environments.
+* It enable developers to isolate their applications from the underlying infrastructure and ensure that they run consistently, regardless of the host operating system or configuration.
+* It provide a consistent environment for applications, regardless of the underlying infrastructure.
 
 
 ## Images:
@@ -23,14 +23,12 @@ It provide a consistent environment for applications, regardless of the underlyi
 
 
 ## Docker:
-Open-source platform and the most popular containerization platform, has revolutionized the way applications are built, deployed, and managed. 
-Allows developers to package their applications into containers and deploy them to any environment with ease
-What is the other containerization platforms?
-
+* Open-source platform and the most popular containerization platform, has revolutionized the way applications are built, deployed, and managed. 
+* Allows developers to package their applications into containers and deploy them to any environment with ease
 
 ## DockerFile:
-Text file that contains a set of instructions to build a Docker image. 
-The Dockerfile defines the base image, the environment variables, the required packages, the application code, and other necessary components needed to create the image.
+* Text file that contains a set of instructions to build a Docker image. 
+* The Dockerfile defines the base image, the environment variables, the required packages, the application code, and other necessary components needed to create the image.
 
 Here is an example of a simple Dockerfile:
 ```bash
@@ -51,7 +49,7 @@ EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
 ```
 Docker Compose:
-Tool for defining and running multi-container Docker applications. It allows developers to define a group of related services, such as web server, database server, and cache server, in a single file called a Compose file, which specifies how the containers should be configured and connected to each other.
+* Tool for defining and running multi-container Docker applications. It allows developers to define a group of related services, such as web server, database server, and cache server, in a single file called a Compose file, which specifies how the containers should be configured and connected to each other.
 
 Here is an example of a general Docker Compose file
 ``bash
