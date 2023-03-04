@@ -89,9 +89,12 @@ Traditional development environments are often limited by the underlying infrast
 * Use VS code
 * Install docker extintion
 * Install http server
-* Create new file `index.html`
+* Create folder for new project => `DockerAndHtml`
+* Create new file inside this folder => `index.html`
 ```html
-Hello Doker
+<h1>
+    Hell Docker!
+</h1>
 ```
 * Click run of F5 to see the result
 
