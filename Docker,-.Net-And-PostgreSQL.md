@@ -7,7 +7,7 @@ This powerful trio of technologies offers developers the ability to build, test,
 * Images
 * Docker
 * Simple example.
-* .Net app and PostgreSql decoraiztion Containerization
+* .Net app example
 
 
 ## Containerization:
