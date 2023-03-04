@@ -85,19 +85,17 @@ Traditional development environments are often limited by the underlying infrast
 ### Collaboration:
  Docker simplifies collaboration between developers, testers, and operations teams. Developers can share their Docker images with other teams, making it easier to test and deploy applications across different environments.
 
-##Genral Exaample:
+## Genral Exaample:
 * Use VS code
 * Install docker extintion
 * Install http server
 * Create new file `index.html`
-
-Index.html:
 ```html
 Hello Doker
 ```
 * Click run of F5 to see the result
 
-##Links:
+## Links:
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 * [Windows 10 Home Docker ](https://docs.docker.com/desktop/install/windows-install/)
 * [Docker Hub](https://hub.docker.com/search?q=)
