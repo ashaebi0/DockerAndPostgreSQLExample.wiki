@@ -87,8 +87,8 @@ Traditional development environments are often limited by the underlying infrast
 
 ## Genral Exaample:
 * Use VS code
-* Install docker extintion
-* Install http server
+* Install docker extinction
+* Install Live Server extinction
 * Create folder for new project => `DockerAndHtml`
 * Create new file inside this folder => `index.html`
 ```html
@@ -97,6 +97,18 @@ Traditional development environments are often limited by the underlying infrast
 </h1>
 ```
 * Click run of F5 to see the result
+* Navigate to [Httpd Official Image](https://hub.docker.com/_/httpd)
+* Create Dockerfile
+```
+```
+* Run the following command in the terminal to buil the image
+```css
+docker build -t my-html-app .
+```
+* Run the container and serve the project files, use the following command
+```css
+docker run -p 8080:80 my-html-app
+```
 
 ## Links:
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
