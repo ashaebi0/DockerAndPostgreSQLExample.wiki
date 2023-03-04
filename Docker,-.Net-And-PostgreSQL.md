@@ -92,10 +92,9 @@ Install http server
 Create new file `index.html`
 
 Index.html
-`html
+```html
 Hello Doker
-`
-
+```
 
 ##Links:
 [Docker Desktop](https://www.docker.com/products/docker-desktop/)
