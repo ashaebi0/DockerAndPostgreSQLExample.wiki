@@ -97,17 +97,26 @@ Traditional development environments are often limited by the underlying infrast
 </h1>
 ```
 * Click run of F5 to see the result
-* Navigate to [Httpd Official Image](https://hub.docker.com/_/httpd)
+* Navigate to the base repostry [Httpd Official Image](https://hub.docker.com/_/httpd) or you can use [nginx](https://hub.docker.com/_/nginx)
 * Create Dockerfile
 ```
+# Use the httpd base image
+FROM httpd:alpine
+
+# Copy the project directory to the document root
+COPY . /usr/local/apache2/htdocs/
 ```
-* Run the following command in the terminal to buil the image
+* Use the following command in the terminal to buil the image
 ```css
-docker build -t my-html-app .
+docker build -t my-html-app:1.0.0 .
 ```
-* Run the container and serve the project files, use the following command
+* Use the following command to see all images
 ```css
-docker run -p 8080:80 my-html-app
+docker images
+```
+* Use the following command to run the container and serve the project files 
+```css
+docker run --name my-container -p 8080:80 my-html-app
 ```
 
 ## Links:
