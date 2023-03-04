@@ -10,7 +10,7 @@ This powerful trio of technologies offers developers the ability to build, test,
 * .Net app example
 
 ## Containerization:
-* Is the process of packaging an application and its dependencies into a container image, which is a lightweight and portable executable package that can run consistently across different environments.
+* Is the process of packaging an application and its dependencies, which is a lightweight and portable executable package that can run consistently across different environments.
 * It enable developers to isolate their applications from the underlying infrastructure and ensure that they run consistently, regardless of the host operating system or configuration.
 * It provide a consistent environment for applications, regardless of the underlying infrastructure.
 
@@ -84,6 +84,24 @@ Traditional development environments are often limited by the underlying infrast
  Docker enables version control of container images, making it easier to track changes, manage updates, and roll back to previous versions. This ensures consistency and reliability in the deployment of applications.
 ### Collaboration:
  Docker simplifies collaboration between developers, testers, and operations teams. Developers can share their Docker images with other teams, making it easier to test and deploy applications across different environments.
+
+##Genral Exaample:
+Use VS code
+Install docker extintion
+Install http server
+Create new file `index.html`
+
+Index.html
+`html
+Hello Doker
+`
+
+
+##Links:
+[Docker Desktop](https://www.docker.com/products/docker-desktop/)
+[Windows 10 Home Docker ](https://docs.docker.com/desktop/install/windows-install/)
+[Docker Hub](https://hub.docker.com/search?q=)
+
 
 
 
