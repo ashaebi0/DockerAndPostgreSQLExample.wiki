@@ -22,7 +22,6 @@ This powerful trio of technologies offers developers the ability to build, test,
 ## Images:
 * Everything needed to run an application, including code, libraries, dependencies, and configurations.
 * You can create image from a base image and can be customized to meet the requirements of the application. 
-* Image is a snapshot of an environment, and a container runs the software. 
 * You can create many containers from the same image, each with its own unique data and state. 
 
 
