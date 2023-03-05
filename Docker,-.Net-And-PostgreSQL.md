@@ -15,6 +15,10 @@ This powerful trio of technologies offers developers the ability to build, test,
 * It provide a consistent environment for applications, regardless of the underlying infrastructure.
 
 
+## Docker:
+* Open-source platform and the most popular containerization platform, has revolutionized the way applications are built, deployed, and managed. 
+* Allows developers to package their applications into containers and deploy them to any environment with ease
+
 ## Images:
 * Everything needed to run an application, including code, libraries, dependencies, and configurations.
 * You can create image from a base image and can be customized to meet the requirements of the application. 
@@ -22,9 +26,7 @@ This powerful trio of technologies offers developers the ability to build, test,
 * You can create many containers from the same image, each with its own unique data and state. 
 
 
-## Docker:
-* Open-source platform and the most popular containerization platform, has revolutionized the way applications are built, deployed, and managed. 
-* Allows developers to package their applications into containers and deploy them to any environment with ease
+
 
 ## DockerFile:
 * Text file that contains a set of instructions to build a Docker image. 
